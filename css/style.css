@@ -13,7 +13,7 @@ body {
   min-height: 100vh;
   font-family: Arial, Tahoma, sans-serif;
   background:
-    radial-gradient(circle at top, #202b45 0%, #10131c 55%, #090b10 100%);
+    radial-gradient(ellipse at top, #24344e 0%, #101722 45%, #090c12 100%);
   color: #ffffff;
   direction: rtl;
 }
@@ -22,73 +22,88 @@ body {
   width: 100%;
   max-width: 650px;
   margin: auto;
-  padding: 35px 20px;
+  padding: 30px 20px;
 }
 
 .brand {
   text-align: center;
-  margin: 30px 0 35px;
+  margin: 25px 0 35px;
 }
 
 .logo {
-  width: 85px;
-  height: 85px;
+  width: 145px;
+  height: 145px;
   margin: auto;
   display: flex;
   align-items: center;
   justify-content: center;
-  border-radius: 25px;
-  background: linear-gradient(135deg, #16c7a0, #087b91);
-  font-size: 42px;
-  box-shadow: 0 10px 35px #16c7a044;
+  overflow: hidden;
+  border-radius: 28px;
+  background: #ffffff;
+  border: 2px solid #16c7a0;
+  box-shadow: 0 12px 40px #16c7a044;
+}
+
+.logo-image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  padding: 5px;
 }
 
 .brand h1 {
-  margin-top: 17px;
-  font-size: 34px;
+  margin-top: 20px;
+  font-size: 35px;
   font-weight: 800;
+  color: #ffffff;
 }
 
 .brand p {
-  margin-top: 9px;
+  margin-top: 10px;
   color: #16c7a0;
-  font-size: 17px;
+  font-size: 18px;
+  font-weight: bold;
 }
 
 .host-panel {
-  padding: 25px 20px;
-  background: #171d2a;
-  border: 1px solid #303b50;
+  padding: 26px 20px;
+  background: linear-gradient(145deg, #1b2636, #121a27);
+  border: 1px solid #35445a;
   border-radius: 20px;
-  box-shadow: 0 15px 45px #00000055;
+  box-shadow: 0 18px 45px #00000055;
 }
 
 .host-panel h2 {
   text-align: center;
-  font-size: 25px;
+  font-size: 26px;
   letter-spacing: 2px;
+  color: #16c7a0;
 }
 
 .description {
-  margin: 12px 0 25px;
-  color: #aab4c7;
+  margin: 14px 0 25px;
+  color: #b5c1d2;
   text-align: center;
-  line-height: 1.7;
+  line-height: 1.8;
+  font-size: 15px;
 }
 
 .device-info {
   display: flex;
+  align-items: center;
   justify-content: space-between;
   gap: 10px;
-  padding: 15px;
-  margin: 10px 0;
-  background: #222b3b;
-  border-radius: 10px;
+  padding: 16px;
+  margin: 12px 0;
+  background: #263448;
+  border: 1px solid #35445a;
+  border-radius: 12px;
   font-size: 14px;
 }
 
 .device-info span {
-  color: #aab4c7;
+  color: #c0cada;
 }
 
 .device-info strong {
@@ -97,43 +112,54 @@ body {
 
 #startButton {
   width: 100%;
-  padding: 17px 12px;
-  margin-top: 20px;
-  border: 0;
+  padding: 18px 12px;
+  margin-top: 22px;
+  border: 1px solid #16a88b;
   border-radius: 12px;
-  background: #087b91;
-  color: white;
+  background: linear-gradient(135deg, #087b91, #075b70);
+  color: #ffffff;
   font-size: 16px;
   font-weight: bold;
   cursor: not-allowed;
   opacity: 0.75;
 }
 
+#startButton:disabled {
+  opacity: 0.75;
+}
+
 .notice {
-  margin-top: 15px;
-  color: #aab4c7;
+  margin-top: 17px;
+  color: #aab8ca;
   text-align: center;
-  font-size: 12px;
-  line-height: 1.8;
+  font-size: 13px;
+  line-height: 1.9;
 }
 
 footer {
   margin-top: 35px;
+  padding: 18px;
   text-align: center;
-  color: #778398;
+  color: #8290a5;
   font-size: 13px;
+  line-height: 2;
 }
 
 @media (max-width: 400px) {
   .container {
-    padding: 20px 12px;
+    padding: 20px 13px;
+  }
+
+  .logo {
+    width: 125px;
+    height: 125px;
   }
 
   .brand h1 {
-    font-size: 29px;
+    font-size: 30px;
   }
 
   .host-panel {
-    padding: 20px 14px;
+    padding: 22px 14px;
   }
 }
