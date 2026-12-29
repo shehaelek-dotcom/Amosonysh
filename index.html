@@ -4,15 +4,21 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#10131c">
+  <meta name="theme-color" content="#101722">
+
   <title>عمو سوني | PS4 Host</title>
+
   <link rel="stylesheet" href="css/style.css">
+
+  <script src="engine/config.js"></script>
 </head>
 
 <body>
+
   <main class="container">
 
     <section class="brand">
+
       <div class="logo">
         <img
           class="logo-image"
@@ -23,6 +29,7 @@
 
       <h1>عمو سوني</h1>
       <p>لديكم لا خوف عليكم</p>
+
     </section>
 
     <section class="host-panel">
@@ -30,17 +37,22 @@
       <h2>PS4 HOST</h2>
 
       <p class="description">
-        منصة عمو سوني لتشغيل أدوات جهاز PlayStation 4
+        منصة عمو سوني المخصصة لجهاز PlayStation 4
       </p>
 
       <div class="device-info">
-        <span>حالة الجهاز</span>
-        <strong id="deviceStatus">بانتظار المحرك</strong>
+        <span>حالة المنصة</span>
+        <strong id="deviceStatus">جاري التجهيز</strong>
       </div>
 
       <div class="device-info">
-        <span>إصدار النظام</span>
-        <strong id="firmwareVersion">سيتم الكشف تلقائياً</strong>
+        <span>إصدار النظام المستهدف</span>
+        <strong id="firmwareVersion">14.05</strong>
+      </div>
+
+      <div class="device-info">
+        <span>حالة المحرك</span>
+        <strong id="engineStatus">لم يتم دمج المحرك</strong>
       </div>
 
       <button id="startButton" type="button" disabled>
@@ -48,18 +60,21 @@
       </button>
 
       <p class="notice">
-        محرك الجيلبريك لإصدار PS4 14.05 قيد التجهيز والاختبار.
+        المشروع قيد التطوير والاختبار.
+        لن يتم تفعيل التشغيل قبل دمج محرك متوافق والتحقق منه.
       </p>
 
     </section>
 
     <footer>
       <p>عمو سوني لديكم لا خوف عليكم</p>
+      <p>PS4 Host - Firmware 14.05</p>
       <p>© 2026 Amu Sony</p>
     </footer>
 
   </main>
 
   <script src="js/app.js"></script>
+
 </body>
 </html>
