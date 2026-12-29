@@ -1,0 +1,139 @@
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  min-height: 100vh;
+  font-family: Arial, Tahoma, sans-serif;
+  background:
+    radial-gradient(circle at top, #202b45 0%, #10131c 55%, #090b10 100%);
+  color: #ffffff;
+  direction: rtl;
+}
+
+.container {
+  width: 100%;
+  max-width: 650px;
+  margin: auto;
+  padding: 35px 20px;
+}
+
+.brand {
+  text-align: center;
+  margin: 30px 0 35px;
+}
+
+.logo {
+  width: 85px;
+  height: 85px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 25px;
+  background: linear-gradient(135deg, #16c7a0, #087b91);
+  font-size: 42px;
+  box-shadow: 0 10px 35px #16c7a044;
+}
+
+.brand h1 {
+  margin-top: 17px;
+  font-size: 34px;
+  font-weight: 800;
+}
+
+.brand p {
+  margin-top: 9px;
+  color: #16c7a0;
+  font-size: 17px;
+}
+
+.host-panel {
+  padding: 25px 20px;
+  background: #171d2a;
+  border: 1px solid #303b50;
+  border-radius: 20px;
+  box-shadow: 0 15px 45px #00000055;
+}
+
+.host-panel h2 {
+  text-align: center;
+  font-size: 25px;
+  letter-spacing: 2px;
+}
+
+.description {
+  margin: 12px 0 25px;
+  color: #aab4c7;
+  text-align: center;
+  line-height: 1.7;
+}
+
+.device-info {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 15px;
+  margin: 10px 0;
+  background: #222b3b;
+  border-radius: 10px;
+  font-size: 14px;
+}
+
+.device-info span {
+  color: #aab4c7;
+}
+
+.device-info strong {
+  color: #16c7a0;
+}
+
+#startButton {
+  width: 100%;
+  padding: 17px 12px;
+  margin-top: 20px;
+  border: 0;
+  border-radius: 12px;
+  background: #087b91;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: not-allowed;
+  opacity: 0.75;
+}
+
+.notice {
+  margin-top: 15px;
+  color: #aab4c7;
+  text-align: center;
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+footer {
+  margin-top: 35px;
+  text-align: center;
+  color: #778398;
+  font-size: 13px;
+}
+
+@media (max-width: 400px) {
+  .container {
+    padding: 20px 12px;
+  }
+
+  .brand h1 {
+    font-size: 29px;
+  }
+
+  .host-panel {
+    padding: 20px 14px;
+  }
+}
